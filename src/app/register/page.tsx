@@ -34,7 +34,7 @@ export default function RegisterPage() {
                     />
 
                     <Input
-                        label="Email"
+                        label="Emaiel"
                         type="email"
                         placeholder="nama@email.com"
                         required
